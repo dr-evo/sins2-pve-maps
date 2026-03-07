@@ -256,6 +256,23 @@
             ]
         },
         {
+            "faction_allowed": "nilari_cult_npc",
+            "faction_spawn_units": [
+                {
+                    "player_index": 16,
+                    "gravity_well_id": 298,
+                    "spawn_units": {
+                        "required_units": [
+                            {
+                                "unit": "dlc_ancient_starbase", "count": [1, 1],
+                                "options": {"items": ["dlc_ancient_starbase_planet_shield"]}
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
             "faction_allowed": "trader_loyalist",
             "faction_spawn_units": [
                 {

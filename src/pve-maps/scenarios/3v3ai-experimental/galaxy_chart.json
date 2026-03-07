@@ -21,7 +21,7 @@
                 {
                     "id": 28,
                     "filling_name": "player_home_planet",
-                    "position": [0.0, 100.0],
+                    "position": [-35.0, 100.0],
                     "ownership": {
                         "npc_filling_name": "aluxian_resurgence"
                     },
@@ -39,7 +39,7 @@
                 {
                     "id": 33,
                     "filling_name": "player_home_planet",
-                    "position": [0.0, -100.0],
+                    "position": [-35.0, -100.0],
                     "ownership": {
                         "npc_filling_name": "pirate"
                     },
@@ -437,18 +437,6 @@
                     "chance_of_loot": 0.0
                 },
                 {
-                    "id": 271,
-                    "filling_name": "random_uncolonizable_cloud",
-                    "position": [0.0, -50.0],
-                    "chance_of_loot": 0.0
-                },
-                {
-                    "id": 272,
-                    "filling_name": "random_uncolonizable_cloud",
-                    "position": [0.0, 50.0],
-                    "chance_of_loot": 0.0
-                },
-                {
                     "id": 280,
                     "filling_name": "random_hive_asteroid",
                     "position": [1000.0, 100.0],
@@ -482,6 +470,24 @@
                     "id": 282,
                     "filling_name": "random_hive_asteroid",
                     "position": [-800.0, 400.0],
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 298,
+                    "filling_name": "player_home_planet",
+                    "position": [35.0, -100.0],
+                    "ownership": {
+                        "npc_filling_name": "nilari_cult"
+                    },
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 295,
+                    "filling_name": "player_home_planet",
+                    "position": [35.0, 100.0],
+                    "ownership": {
+                        "npc_filling_name": "alutar_sect"
+                    },
                     "chance_of_loot": 0.0
                 }
             ]
@@ -829,26 +835,6 @@
             "node_b": 146
         },
         {
-            "id": 273,
-            "node_a": 28,
-            "node_b": 272
-        },
-        {
-            "id": 274,
-            "node_a": 272,
-            "node_b": 1
-        },
-        {
-            "id": 275,
-            "node_a": 33,
-            "node_b": 271
-        },
-        {
-            "id": 276,
-            "node_a": 271,
-            "node_b": 1
-        },
-        {
             "id": 277,
             "node_a": 90,
             "node_b": 1
@@ -907,6 +893,26 @@
             "id": 294,
             "node_a": 89,
             "node_b": 69
+        },
+        {
+            "id": 299,
+            "node_a": 28,
+            "node_b": 1
+        },
+        {
+            "id": 300,
+            "node_a": 295,
+            "node_b": 1
+        },
+        {
+            "id": 301,
+            "node_a": 33,
+            "node_b": 1
+        },
+        {
+            "id": 302,
+            "node_a": 298,
+            "node_b": 1
         }
     ],
     "recommended_team_count": 1

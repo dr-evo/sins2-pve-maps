@@ -135,7 +135,7 @@
                 {
                     "id": 79,
                     "filling_name": "player_home_planet",
-                    "position": [0.0, -100.0],
+                    "position": [-35.0, -100.0],
                     "ownership": {
                         "npc_filling_name": "viturak_cabal"
                     },
@@ -159,7 +159,7 @@
                 {
                     "id": 81,
                     "filling_name": "player_home_planet",
-                    "position": [0.0, 100.0],
+                    "position": [-35.0, 100.0],
                     "ownership": {
                         "npc_filling_name": "jiskun_force"
                     },
@@ -590,6 +590,24 @@
                     "filling_name": "wormhole_fixture",
                     "position": [-203.051849, 0.619781],
                     "orbit_speed_scalar": 0.0,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 254,
+                    "filling_name": "player_home_planet",
+                    "position": [35.0, 100.0],
+                    "ownership": {
+                        "npc_filling_name": "alutar_sect"
+                    },
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 255,
+                    "filling_name": "player_home_planet",
+                    "position": [35.0, -100.0],
+                    "ownership": {
+                        "npc_filling_name": "nilari_cult"
+                    },
                     "chance_of_loot": 0.0
                 }
             ]
@@ -1087,6 +1105,16 @@
             "node_a": 247,
             "node_b": 241,
             "type": "wormhole"
+        },
+        {
+            "id": 256,
+            "node_a": 254,
+            "node_b": 0
+        },
+        {
+            "id": 257,
+            "node_a": 255,
+            "node_b": 0
         }
     ],
     "recommended_team_count": 1

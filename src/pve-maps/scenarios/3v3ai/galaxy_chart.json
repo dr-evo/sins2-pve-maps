@@ -88,7 +88,7 @@
                 {
                     "id": 73,
                     "filling_name": "player_home_planet",
-                    "position": [-97.859093, -103.386230],
+                    "position": [-100.0, -100.0],
                     "ownership": {
                         "npc_filling_name": "pranast_united"
                     },
@@ -100,7 +100,7 @@
                 {
                     "id": 74,
                     "filling_name": "player_home_planet",
-                    "position": [102.140907, -103.386230],
+                    "position": [100.0, -100.0],
                     "ownership": {
                         "npc_filling_name": "aluxian_resurgence"
                     },
@@ -112,7 +112,7 @@
                 {
                     "id": 79,
                     "filling_name": "player_home_planet",
-                    "position": [0.433167, -101.150879],
+                    "position": [-35.0, -100.0],
                     "ownership": {
                         "npc_filling_name": "viturak_cabal"
                     },
@@ -124,7 +124,7 @@
                 {
                     "id": 80,
                     "filling_name": "player_home_planet",
-                    "position": [-97.859093, -303.386261],
+                    "position": [-100.0, -300.0],
                     "ownership": {
                         "npc_filling_name": "eivonns_frigates"
                     },
@@ -136,7 +136,7 @@
                 {
                     "id": 81,
                     "filling_name": "player_home_planet",
-                    "position": [-1.104187, -302.285034],
+                    "position": [-35.0, -300.0],
                     "ownership": {
                         "npc_filling_name": "jiskun_force"
                     },
@@ -148,7 +148,7 @@
                 {
                     "id": 75,
                     "filling_name": "player_home_planet",
-                    "position": [102.140907, -303.386261],
+                    "position": [100.0, -300.0],
                     "ownership": {
                         "npc_filling_name": "pirate",
                         "npc_filling_type": "enemy_faction"
@@ -266,7 +266,7 @@
                 {
                     "id": 182,
                     "filling_name": "random_gas_giant_planet",
-                    "position": [-3.911743, -602.439819],
+                    "position": [0.0, -600.0],
                     "orbit_speed_scalar": 0.0,
                     "chance_of_first_planet_bonus": 1.0,
                     "chance_of_second_planet_bonus": 1.0,
@@ -278,7 +278,7 @@
                 {
                     "id": 181,
                     "filling_name": "random_gas_giant_planet",
-                    "position": [0.370117, 200.400513],
+                    "position": [0.0, 200.0],
                     "orbit_speed_scalar": 0.0,
                     "chance_of_first_planet_bonus": 1.0,
                     "chance_of_second_planet_bonus": 1.0,
@@ -458,14 +458,14 @@
                 {
                     "id": 237,
                     "filling_name": "wormhole_fixture",
-                    "position": [-101.947571, -197.180603],
+                    "position": [-100.0, -200.0],
                     "orbit_speed_scalar": 0.0,
                     "chance_of_loot": 0.0
                 },
                 {
                     "id": 241,
                     "filling_name": "wormhole_fixture",
-                    "position": [99.739258, -198.600891],
+                    "position": [100.0, -200.0],
                     "orbit_speed_scalar": 0.0,
                     "chance_of_loot": 0.0
                 },
@@ -479,8 +479,26 @@
                 {
                     "id": 291,
                     "filling_name": "wormhole_fixture",
-                    "position": [-201.382324, -201.607666],
+                    "position": [-200.0, -200.0],
                     "orbit_speed_scalar": 0.0,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 298,
+                    "filling_name": "player_home_planet",
+                    "position": [35.0, -100.0],
+                    "ownership": {
+                        "npc_filling_name": "alutar_sect"
+                    },
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 299,
+                    "filling_name": "player_home_planet",
+                    "position": [35.0, -300.0],
+                    "ownership": {
+                        "npc_filling_name": "nilari_cult"
+                    },
                     "chance_of_loot": 0.0
                 }
             ]
@@ -868,6 +886,16 @@
             "id": 297,
             "node_a": 170,
             "node_b": 291
+        },
+        {
+            "id": 300,
+            "node_a": 299,
+            "node_b": 0
+        },
+        {
+            "id": 301,
+            "node_a": 298,
+            "node_b": 0
         }
     ],
     "recommended_team_count": 1

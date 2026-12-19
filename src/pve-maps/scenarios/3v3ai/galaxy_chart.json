@@ -18,8 +18,8 @@
                     "id": 3,
                     "filling_name": "player_home_planet",
                     "position": [
-                        -1000,
-                        400
+                        -550,
+                        200
                     ],
                     "rotation": 180,
                     "ownership": {
@@ -34,8 +34,8 @@
                     "id": 9,
                     "filling_name": "player_home_planet",
                     "position": [
-                        -1000,
-                        -0
+                        -550,
+                        0
                     ],
                     "ownership": {
                         "player_index": 1
@@ -49,8 +49,8 @@
                     "id": 28,
                     "filling_name": "player_home_planet",
                     "position": [
-                        -1000,
-                        -400
+                        -550,
+                        -200
                     ],
                     "ownership": {
                         "player_index": 2
@@ -64,8 +64,8 @@
                     "id": 35,
                     "filling_name": "player_home_planet",
                     "position": [
-                        1000,
-                        400
+                        550,
+                        200
                     ],
                     "ownership": {
                         "player_index": 5
@@ -79,8 +79,8 @@
                     "id": 69,
                     "filling_name": "player_home_planet",
                     "position": [
-                        1000,
-                        -0
+                        550,
+                        0
                     ],
                     "ownership": {
                         "player_index": 6
@@ -94,8 +94,8 @@
                     "id": 70,
                     "filling_name": "player_home_planet",
                     "position": [
-                        1000,
-                        -400
+                        550,
+                        -200
                     ],
                     "ownership": {
                         "player_index": 7
@@ -109,8 +109,8 @@
                     "id": 73,
                     "filling_name": "player_home_planet",
                     "position": [
-                        -75,
-                        50
+                        -50,
+                        25
                     ],
                     "ownership": {
                         "npc_filling_name": "pranast_united"
@@ -124,8 +124,8 @@
                     "id": 74,
                     "filling_name": "player_home_planet",
                     "position": [
-                        75,
-                        50
+                        50,
+                        25
                     ],
                     "ownership": {
                         "npc_filling_name": "aluxian_resurgence"
@@ -154,8 +154,8 @@
                     "id": 80,
                     "filling_name": "player_home_planet",
                     "position": [
-                        -75,
-                        -50
+                        -50,
+                        -25
                     ],
                     "ownership": {
                         "npc_filling_name": "eivonns_frigates"
@@ -184,8 +184,8 @@
                     "id": 75,
                     "filling_name": "player_home_planet",
                     "position": [
-                        75,
-                        -50
+                        50,
+                        -25
                     ],
                     "ownership": {
                         "npc_filling_name": "pirate",
@@ -200,36 +200,35 @@
                     "id": 85,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -1300,
-                        -0
+                        -625,
+                        200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_first_planet_bonus": 0,
                     "chance_of_second_planet_bonus": 0,
                     "chance_of_loot": 0,
-                    "loot_level": 0,
-                    "primary_fixture_override_name": "Inactive Wormhole"
+                    "loot_level": 0
                 },
                 {
                     "id": 90,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        1300,
-                        -0
+                        625,
+                        -200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_first_planet_bonus": 0,
                     "chance_of_second_planet_bonus": 0,
                     "chance_of_loot": 0,
                     "loot_level": 0,
-                    "primary_fixture_override_name": "Dead Wormhole"
+                    "primary_fixture_override_name": ":Dead Wormhole"
                 },
                 {
                     "id": 167,
                     "filling_name": "random_barren_planet",
                     "position": [
-                        -400,
-                        400
+                        -250,
+                        200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -238,8 +237,8 @@
                     "id": 168,
                     "filling_name": "random_rich_planet",
                     "position": [
-                        -200,
-                        400
+                        -150,
+                        200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 1,
@@ -249,8 +248,8 @@
                     "id": 169,
                     "filling_name": "random_barren_planet",
                     "position": [
-                        -400,
-                        -0
+                        -250,
+                        0
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -259,8 +258,8 @@
                     "id": 170,
                     "filling_name": "random_rich_planet",
                     "position": [
-                        -200,
-                        -0
+                        -150,
+                        0
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 1,
@@ -270,8 +269,8 @@
                     "id": 171,
                     "filling_name": "random_barren_planet",
                     "position": [
-                        -400,
-                        -400
+                        -250,
+                        -200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -280,8 +279,8 @@
                     "id": 172,
                     "filling_name": "random_rich_planet",
                     "position": [
-                        -200,
-                        -400
+                        -150,
+                        -200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 1,
@@ -291,8 +290,8 @@
                     "id": 175,
                     "filling_name": "random_barren_planet",
                     "position": [
-                        400,
-                        400
+                        250,
+                        200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -301,8 +300,8 @@
                     "id": 176,
                     "filling_name": "random_rich_planet",
                     "position": [
-                        200,
-                        400
+                        150,
+                        200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 1,
@@ -312,7 +311,7 @@
                     "id": 177,
                     "filling_name": "random_barren_planet",
                     "position": [
-                        400,
+                        250,
                         -0
                     ],
                     "orbit_speed_scalar": 0,
@@ -322,7 +321,7 @@
                     "id": 178,
                     "filling_name": "random_rich_planet",
                     "position": [
-                        200,
+                        150,
                         -0
                     ],
                     "orbit_speed_scalar": 0,
@@ -333,8 +332,8 @@
                     "id": 179,
                     "filling_name": "random_barren_planet",
                     "position": [
-                        400,
-                        -400
+                        250,
+                        -200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -343,8 +342,8 @@
                     "id": 180,
                     "filling_name": "random_rich_planet",
                     "position": [
-                        200,
-                        -400
+                        150,
+                        -200
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 1,
@@ -354,7 +353,7 @@
                     "id": 182,
                     "filling_name": "random_gas_giant_planet",
                     "position": [
-                        -0,
+                        0,
                         -200
                     ],
                     "orbit_speed_scalar": 0,
@@ -369,7 +368,7 @@
                     "id": 181,
                     "filling_name": "random_gas_giant_planet",
                     "position": [
-                        -0,
+                        0,
                         200
                     ],
                     "orbit_speed_scalar": 0,
@@ -384,8 +383,8 @@
                     "id": 105,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        -800,
-                        500
+                        -450,
+                        250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -394,8 +393,8 @@
                     "id": 107,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        -600,
-                        500
+                        -350,
+                        250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -404,8 +403,8 @@
                     "id": 106,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        -800,
-                        300
+                        -450,
+                        150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -414,8 +413,8 @@
                     "id": 108,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        -600,
-                        300
+                        -350,
+                        150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -424,8 +423,8 @@
                     "id": 113,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        -800,
-                        100
+                        -450,
+                        50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -434,8 +433,8 @@
                     "id": 115,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        -600,
-                        100
+                        -350,
+                        50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -444,8 +443,8 @@
                     "id": 114,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        -800,
-                        -100
+                        -450,
+                        -50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -454,8 +453,8 @@
                     "id": 116,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        -600,
-                        -100
+                        -350,
+                        -50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -464,8 +463,8 @@
                     "id": 121,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        -800,
-                        -300
+                        -450,
+                        -150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -474,8 +473,8 @@
                     "id": 123,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        -600,
-                        -300
+                        -350,
+                        -150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -484,8 +483,8 @@
                     "id": 122,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        -800,
-                        -500
+                        -450,
+                        -250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -494,8 +493,8 @@
                     "id": 124,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        -600,
-                        -500
+                        -350,
+                        -250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -504,8 +503,8 @@
                     "id": 141,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        600,
-                        500
+                        350,
+                        250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -514,8 +513,8 @@
                     "id": 143,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        800,
-                        500
+                        450,
+                        250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -524,8 +523,8 @@
                     "id": 142,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        600,
-                        300
+                        350,
+                        150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -534,8 +533,8 @@
                     "id": 144,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        800,
-                        300
+                        450,
+                        150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -544,8 +543,8 @@
                     "id": 149,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        600,
-                        100
+                        350,
+                        50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -554,8 +553,8 @@
                     "id": 151,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        800,
-                        100
+                        450,
+                        50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -564,8 +563,8 @@
                     "id": 150,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        600,
-                        -100
+                        350,
+                        -50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -574,8 +573,8 @@
                     "id": 152,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        800,
-                        -100
+                        450,
+                        -50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -584,8 +583,8 @@
                     "id": 155,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        600,
-                        -300
+                        350,
+                        -150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -594,8 +593,8 @@
                     "id": 157,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        800,
-                        -300
+                        450,
+                        -150
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -604,8 +603,8 @@
                     "id": 156,
                     "filling_name": "home_volcanic_planet",
                     "position": [
-                        600,
-                        -500
+                        350,
+                        -250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -614,8 +613,8 @@
                     "id": 158,
                     "filling_name": "home_ice_planet",
                     "position": [
-                        800,
-                        -500
+                        450,
+                        -250
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -624,8 +623,8 @@
                     "id": 237,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -50,
-                        -0
+                        0,
+                        50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -634,8 +633,8 @@
                     "id": 241,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        50,
-                        -0
+                        -0,
+                        -50
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -644,8 +643,8 @@
                     "id": 290,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        100,
-                        -0
+                        50,
+                        0
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -654,8 +653,8 @@
                     "id": 291,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -100,
-                        -0
+                        -50,
+                        0
                     ],
                     "orbit_speed_scalar": 0,
                     "chance_of_loot": 0
@@ -683,6 +682,106 @@
                         "npc_filling_name": "nilari_cult"
                     },
                     "chance_of_loot": 0
+                },
+                {
+                    "id": 302,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        625,
+                        75
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 303,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        625,
+                        125
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 304,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        -625,
+                        -75
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 305,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        -625,
+                        -125
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 310,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        -625,
+                        125
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 312,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        -625,
+                        -200
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 314,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        -625,
+                        75
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 316,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        625,
+                        -75
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 318,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        625,
+                        200
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 320,
+                    "filling_name": "wormhole_fixture",
+                    "position": [
+                        625,
+                        -125
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
                 }
             ]
         }
@@ -692,16 +791,6 @@
             "id": 86,
             "node_a": 85,
             "node_b": 3
-        },
-        {
-            "id": 88,
-            "node_a": 85,
-            "node_b": 9
-        },
-        {
-            "id": 92,
-            "node_a": 35,
-            "node_b": 90
         },
         {
             "id": 109,
@@ -754,11 +843,6 @@
             "node_b": 123
         },
         {
-            "id": 128,
-            "node_a": 85,
-            "node_b": 28
-        },
-        {
             "id": 129,
             "node_a": 28,
             "node_b": 121
@@ -767,11 +851,6 @@
             "id": 130,
             "node_a": 28,
             "node_b": 122
-        },
-        {
-            "id": 131,
-            "node_a": 90,
-            "node_b": 69
         },
         {
             "id": 132,
@@ -1079,6 +1158,92 @@
             "id": 301,
             "node_a": 298,
             "node_b": 0
+        },
+        {
+            "id": 306,
+            "node_a": 69,
+            "node_b": 302
+        },
+        {
+            "id": 307,
+            "node_a": 35,
+            "node_b": 303
+        },
+        {
+            "id": 308,
+            "node_a": 9,
+            "node_b": 304
+        },
+        {
+            "id": 309,
+            "node_a": 28,
+            "node_b": 305
+        },
+        {
+            "id": 311,
+            "node_a": 310,
+            "node_b": 305,
+            "type": "wormhole"
+        },
+        {
+            "id": 313,
+            "node_a": 312,
+            "node_b": 304,
+            "type": "wormhole"
+        },
+        {
+            "id": 315,
+            "node_a": 314,
+            "node_b": 85,
+            "type": "wormhole"
+        },
+        {
+            "id": 317,
+            "node_a": 90,
+            "node_b": 316,
+            "type": "wormhole"
+        },
+        {
+            "id": 319,
+            "node_a": 302,
+            "node_b": 318,
+            "type": "wormhole"
+        },
+        {
+            "id": 321,
+            "node_a": 320,
+            "node_b": 303,
+            "type": "wormhole"
+        },
+        {
+            "id": 322,
+            "node_a": 70,
+            "node_b": 320
+        },
+        {
+            "id": 323,
+            "node_a": 316,
+            "node_b": 69
+        },
+        {
+            "id": 324,
+            "node_a": 318,
+            "node_b": 35
+        },
+        {
+            "id": 325,
+            "node_a": 9,
+            "node_b": 314
+        },
+        {
+            "id": 326,
+            "node_a": 312,
+            "node_b": 28
+        },
+        {
+            "id": 327,
+            "node_a": 310,
+            "node_b": 3
         }
     ],
     "recommended_team_count": 1

@@ -7,13 +7,12 @@
             "filling_name": "random_star",
             "position": [
                 0,
-                -0
+                0
             ],
             "rotation": 331.6895751953125,
             "orbit_speed_scalar": 0,
             "chance_of_first_planet_bonus": 0,
             "chance_of_second_planet_bonus": 0,
-            "primary_fixture_override_name": ":star_name.37",
             "child_nodes": [
                 {
                     "id": 1,

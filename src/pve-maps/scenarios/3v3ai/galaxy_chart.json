@@ -10,7 +10,6 @@
             "orbit_speed_scalar": 0.0,
             "chance_of_first_planet_bonus": 0.0,
             "chance_of_second_planet_bonus": 0.0,
-            "primary_fixture_override_name": "star_name.37",
             "child_nodes": [
                 {
                     "id": 3,
@@ -160,18 +159,25 @@
                 },
                 {
                     "id": 85,
-                    "filling_name": "random_antimatter_fountain_fixture",
+                    "filling_name": "wormhole_fixture",
                     "position": [-2600.0, -200.0],
                     "orbit_speed_scalar": 0.0,
                     "chance_of_first_planet_bonus": 0.0,
                     "chance_of_second_planet_bonus": 0.0,
-                    "chance_of_loot": 0.0
+                    "chance_of_loot": 0.0,
+                    "loot_level": 0,
+                    "primary_fixture_override_name": "Inactive Wormhole"
                 },
                 {
                     "id": 90,
-                    "filling_name": "random_antimatter_fountain_fixture",
+                    "filling_name": "wormhole_fixture",
                     "position": [2600.0, -200.0],
-                    "chance_of_loot": 0.0
+                    "orbit_speed_scalar": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0,
+                    "chance_of_loot": 0.0,
+                    "loot_level": 0,
+                    "primary_fixture_override_name": "Dead Wormhole"
                 },
                 {
                     "id": 167,

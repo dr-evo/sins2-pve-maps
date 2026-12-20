@@ -991,7 +991,8 @@
                         0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 319,
@@ -1001,7 +1002,8 @@
                         -0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 }
             ]
         }

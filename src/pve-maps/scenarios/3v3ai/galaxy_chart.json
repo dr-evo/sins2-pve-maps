@@ -691,7 +691,8 @@
                         50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 303,
@@ -701,7 +702,8 @@
                         0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 304,
@@ -711,7 +713,8 @@
                         -50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 305,
@@ -721,7 +724,8 @@
                         -0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 310,
@@ -731,7 +735,8 @@
                         0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 312,
@@ -741,7 +746,8 @@
                         -200
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 314,
@@ -751,7 +757,8 @@
                         50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 316,
@@ -761,7 +768,8 @@
                         -50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 318,
@@ -771,7 +779,8 @@
                         200
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 320,
@@ -781,7 +790,8 @@
                         0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 328,
@@ -791,7 +801,8 @@
                         -0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 329,
@@ -801,7 +812,8 @@
                         -0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 }
             ]
         }

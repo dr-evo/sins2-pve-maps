@@ -4,7 +4,7 @@
   - trade ships not going to minor factions via AI space
 - minor factions' abilities can reach central planets
 - no space for AI to muck about
-- Built for patch 2.20.0 (ARES rising)
+- Updated for patch 2.20.0 (ARES rising)
 
 
 # Features
@@ -21,10 +21,11 @@
 
 
 # Changelog
-- 2026-12-19
-  - Changed backdoor systems to wormholes to prevent ARES vasari from glitching out
-  - Significantly reduced distance between planets to better support Eidolon corruption spread
-- 2025-10-25
+- [1.2.0] 2026-12-20 
+  - Change backdoor systems to wormholes to prevent ARES vasari from glitching out
+  - Reduce distance between planets to better support Eidolon corruption spread
+  - Add Eidolon support to 3v3 experimental
+- [1.0.0] 2025-10-25
   - initial release
 
 

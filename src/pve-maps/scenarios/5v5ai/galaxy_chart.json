@@ -963,8 +963,8 @@
                     "id": 300,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -425
+                        -800,
+                        0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -974,8 +974,8 @@
                     "id": 301,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -375
+                        -800,
+                        50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -985,8 +985,8 @@
                     "id": 302,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -475
+                        -700,
+                        -400
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -996,8 +996,8 @@
                     "id": 303,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -325
+                        -850,
+                        50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1007,19 +1007,8 @@
                     "id": 304,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -225
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 305,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        -175
+                        -700,
+                        -200
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1029,19 +1018,8 @@
                     "id": 306,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -275
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 307,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        -125
+                        -850,
+                        -50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1051,19 +1029,8 @@
                     "id": 308,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -25
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 309,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        25
+                        -800,
+                        -50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1073,41 +1040,8 @@
                     "id": 310,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        -75
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 311,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        75
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 312,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        175
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 313,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        225
+                        -700,
+                        0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1117,41 +1051,8 @@
                     "id": 314,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        125
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 315,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        275
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 316,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        375
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 317,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        425
+                        -700,
+                        200
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1161,19 +1062,8 @@
                     "id": 318,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -600,
-                        325
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 319,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        -600,
-                        475
+                        -700,
+                        400
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1183,8 +1073,8 @@
                     "id": 340,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -425
+                        800,
+                        -0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1194,8 +1084,8 @@
                     "id": 341,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -375
+                        800,
+                        50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1205,8 +1095,8 @@
                     "id": 342,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -475
+                        700,
+                        -400
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1216,8 +1106,8 @@
                     "id": 343,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -325
+                        850,
+                        50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1227,19 +1117,8 @@
                     "id": 344,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -225
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 345,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        -175
+                        700,
+                        -200
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1249,19 +1128,8 @@
                     "id": 346,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -275
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 347,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        -125
+                        850,
+                        -50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1271,19 +1139,8 @@
                     "id": 348,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -25
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 349,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        25
+                        800,
+                        -50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1293,41 +1150,8 @@
                     "id": 350,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        -75
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 351,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        75
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 352,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        175
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 353,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        225
+                        700,
+                        -0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1337,41 +1161,8 @@
                     "id": 354,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        125
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 355,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        275
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 356,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        375
-                    ],
-                    "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
-                },
-                {
-                    "id": 357,
-                    "filling_name": "wormhole_fixture",
-                    "position": [
-                        600,
-                        425
+                        700,
+                        200
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
@@ -1381,23 +1172,32 @@
                     "id": 358,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        600,
-                        325
+                        700,
+                        400
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true,
                     "chance_of_loot": 0
                 },
                 {
-                    "id": 359,
-                    "filling_name": "wormhole_fixture",
+                    "id": 400,
+                    "filling_name": "random_antimatter_fountain_fixture",
                     "position": [
-                        600,
-                        475
+                        850,
+                        0
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true,
-                    "chance_of_loot": 0
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 401,
+                    "filling_name": "random_antimatter_fountain_fixture",
+                    "position": [
+                        -850,
+                        0
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
                 }
             ]
         }
@@ -1971,54 +1771,9 @@
             "node_b": 318
         },
         {
-            "id": 321,
-            "node_a": 1,
-            "node_b": 316
-        },
-        {
-            "id": 322,
-            "node_a": 1,
-            "node_b": 317
-        },
-        {
-            "id": 323,
-            "node_a": 1,
-            "node_b": 319
-        },
-        {
-            "id": 324,
-            "node_a": 3,
-            "node_b": 312
-        },
-        {
             "id": 325,
             "node_a": 3,
             "node_b": 314
-        },
-        {
-            "id": 326,
-            "node_a": 3,
-            "node_b": 313
-        },
-        {
-            "id": 327,
-            "node_a": 3,
-            "node_b": 315
-        },
-        {
-            "id": 328,
-            "node_a": 311,
-            "node_b": 9
-        },
-        {
-            "id": 329,
-            "node_a": 309,
-            "node_b": 9
-        },
-        {
-            "id": 330,
-            "node_a": 308,
-            "node_b": 9
         },
         {
             "id": 331,
@@ -2026,39 +1781,9 @@
             "node_b": 9
         },
         {
-            "id": 332,
-            "node_a": 307,
-            "node_b": 28
-        },
-        {
-            "id": 333,
-            "node_a": 305,
-            "node_b": 28
-        },
-        {
             "id": 334,
             "node_a": 304,
             "node_b": 28
-        },
-        {
-            "id": 335,
-            "node_a": 306,
-            "node_b": 28
-        },
-        {
-            "id": 336,
-            "node_a": 303,
-            "node_b": 250
-        },
-        {
-            "id": 337,
-            "node_a": 301,
-            "node_b": 250
-        },
-        {
-            "id": 338,
-            "node_a": 300,
-            "node_b": 250
         },
         {
             "id": 339,
@@ -2071,54 +1796,9 @@
             "node_b": 30
         },
         {
-            "id": 361,
-            "node_a": 356,
-            "node_b": 30
-        },
-        {
-            "id": 362,
-            "node_a": 357,
-            "node_b": 30
-        },
-        {
-            "id": 363,
-            "node_a": 359,
-            "node_b": 30
-        },
-        {
-            "id": 364,
-            "node_a": 355,
-            "node_b": 35
-        },
-        {
-            "id": 365,
-            "node_a": 353,
-            "node_b": 35
-        },
-        {
-            "id": 366,
-            "node_a": 352,
-            "node_b": 35
-        },
-        {
             "id": 367,
             "node_a": 354,
             "node_b": 35
-        },
-        {
-            "id": 368,
-            "node_a": 351,
-            "node_b": 69
-        },
-        {
-            "id": 369,
-            "node_a": 349,
-            "node_b": 69
-        },
-        {
-            "id": 370,
-            "node_a": 348,
-            "node_b": 69
         },
         {
             "id": 371,
@@ -2126,39 +1806,9 @@
             "node_b": 69
         },
         {
-            "id": 372,
-            "node_a": 347,
-            "node_b": 70
-        },
-        {
-            "id": 373,
-            "node_a": 345,
-            "node_b": 70
-        },
-        {
             "id": 374,
             "node_a": 344,
             "node_b": 70
-        },
-        {
-            "id": 375,
-            "node_a": 346,
-            "node_b": 70
-        },
-        {
-            "id": 376,
-            "node_a": 343,
-            "node_b": 264
-        },
-        {
-            "id": 377,
-            "node_a": 341,
-            "node_b": 264
-        },
-        {
-            "id": 378,
-            "node_a": 340,
-            "node_b": 264
         },
         {
             "id": 379,
@@ -2196,36 +1846,6 @@
             "type": "wormhole"
         },
         {
-            "id": 385,
-            "node_a": 305,
-            "node_b": 312,
-            "type": "wormhole"
-        },
-        {
-            "id": 386,
-            "node_a": 307,
-            "node_b": 316,
-            "type": "wormhole"
-        },
-        {
-            "id": 387,
-            "node_a": 309,
-            "node_b": 313,
-            "type": "wormhole"
-        },
-        {
-            "id": 388,
-            "node_a": 311,
-            "node_b": 317,
-            "type": "wormhole"
-        },
-        {
-            "id": 389,
-            "node_a": 315,
-            "node_b": 319,
-            "type": "wormhole"
-        },
-        {
             "id": 390,
             "node_a": 342,
             "node_b": 346,
@@ -2256,34 +1876,54 @@
             "type": "wormhole"
         },
         {
-            "id": 395,
-            "node_a": 345,
-            "node_b": 352,
-            "type": "wormhole"
+            "id": 402,
+            "node_a": 306,
+            "node_b": 401
         },
         {
-            "id": 396,
-            "node_a": 347,
-            "node_b": 356,
-            "type": "wormhole"
+            "id": 403,
+            "node_a": 308,
+            "node_b": 401
         },
         {
-            "id": 397,
-            "node_a": 349,
-            "node_b": 353,
-            "type": "wormhole"
+            "id": 404,
+            "node_a": 300,
+            "node_b": 401
         },
         {
-            "id": 398,
-            "node_a": 351,
-            "node_b": 357,
-            "type": "wormhole"
+            "id": 405,
+            "node_a": 301,
+            "node_b": 401
         },
         {
-            "id": 399,
-            "node_a": 355,
-            "node_b": 359,
-            "type": "wormhole"
+            "id": 406,
+            "node_a": 303,
+            "node_b": 401
+        },
+        {
+            "id": 407,
+            "node_a": 346,
+            "node_b": 400
+        },
+        {
+            "id": 408,
+            "node_a": 348,
+            "node_b": 400
+        },
+        {
+            "id": 409,
+            "node_a": 340,
+            "node_b": 400
+        },
+        {
+            "id": 410,
+            "node_a": 341,
+            "node_b": 400
+        },
+        {
+            "id": 411,
+            "node_a": 343,
+            "node_b": 400
         }
     ],
     "recommended_team_count": 1

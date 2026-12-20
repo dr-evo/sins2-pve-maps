@@ -200,7 +200,7 @@
                     "id": 85,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -625,
+                        -700,
                         200
                     ],
                     "orbit_speed_scalar": 0,
@@ -213,7 +213,7 @@
                     "id": 90,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        625,
+                        700,
                         -200
                     ],
                     "orbit_speed_scalar": 0,
@@ -687,8 +687,8 @@
                     "id": 302,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        625,
-                        75
+                        850,
+                        50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -697,8 +697,8 @@
                     "id": 303,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        625,
-                        125
+                        800,
+                        0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -707,8 +707,8 @@
                     "id": 304,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -625,
-                        -75
+                        -850,
+                        -50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -717,8 +717,8 @@
                     "id": 305,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -625,
-                        -125
+                        -800,
+                        -0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -727,8 +727,8 @@
                     "id": 310,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -625,
-                        125
+                        -700,
+                        0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -737,7 +737,7 @@
                     "id": 312,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -625,
+                        -700,
                         -200
                     ],
                     "original_parent_id": 0,
@@ -747,8 +747,8 @@
                     "id": 314,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        -625,
-                        75
+                        -850,
+                        50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -757,8 +757,8 @@
                     "id": 316,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        625,
-                        -75
+                        850,
+                        -50
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -767,7 +767,7 @@
                     "id": 318,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        625,
+                        700,
                         200
                     ],
                     "original_parent_id": 0,
@@ -777,8 +777,28 @@
                     "id": 320,
                     "filling_name": "wormhole_fixture",
                     "position": [
-                        625,
-                        -125
+                        700,
+                        0
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 328,
+                    "filling_name": "random_antimatter_fountain_fixture",
+                    "position": [
+                        850,
+                        -0
+                    ],
+                    "original_parent_id": 0,
+                    "ignore_orbit_overlap_checks": true
+                },
+                {
+                    "id": 329,
+                    "filling_name": "random_antimatter_fountain_fixture",
+                    "position": [
+                        -850,
+                        -0
                     ],
                     "original_parent_id": 0,
                     "ignore_orbit_overlap_checks": true
@@ -1160,26 +1180,6 @@
             "node_b": 0
         },
         {
-            "id": 306,
-            "node_a": 69,
-            "node_b": 302
-        },
-        {
-            "id": 307,
-            "node_a": 35,
-            "node_b": 303
-        },
-        {
-            "id": 308,
-            "node_a": 9,
-            "node_b": 304
-        },
-        {
-            "id": 309,
-            "node_a": 28,
-            "node_b": 305
-        },
-        {
             "id": 311,
             "node_a": 310,
             "node_b": 305,
@@ -1216,24 +1216,9 @@
             "type": "wormhole"
         },
         {
-            "id": 322,
-            "node_a": 70,
-            "node_b": 320
-        },
-        {
-            "id": 323,
-            "node_a": 316,
-            "node_b": 69
-        },
-        {
             "id": 324,
             "node_a": 318,
             "node_b": 35
-        },
-        {
-            "id": 325,
-            "node_a": 9,
-            "node_b": 314
         },
         {
             "id": 326,
@@ -1241,9 +1226,44 @@
             "node_b": 28
         },
         {
-            "id": 327,
-            "node_a": 310,
-            "node_b": 3
+            "id": 330,
+            "node_a": 69,
+            "node_b": 320
+        },
+        {
+            "id": 331,
+            "node_a": 316,
+            "node_b": 328
+        },
+        {
+            "id": 332,
+            "node_a": 303,
+            "node_b": 328
+        },
+        {
+            "id": 333,
+            "node_a": 302,
+            "node_b": 328
+        },
+        {
+            "id": 334,
+            "node_a": 305,
+            "node_b": 329
+        },
+        {
+            "id": 335,
+            "node_a": 304,
+            "node_b": 329
+        },
+        {
+            "id": 336,
+            "node_a": 314,
+            "node_b": 329
+        },
+        {
+            "id": 337,
+            "node_a": 9,
+            "node_b": 310
         }
     ],
     "recommended_team_count": 1

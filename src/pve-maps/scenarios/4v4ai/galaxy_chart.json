@@ -815,7 +815,8 @@
                         -350
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 259,
@@ -825,7 +826,8 @@
                         -300
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 260,
@@ -835,7 +837,8 @@
                         -250
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 261,
@@ -845,7 +848,8 @@
                         -150
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 262,
@@ -855,7 +859,8 @@
                         -100
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 263,
@@ -865,7 +870,8 @@
                         -50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 264,
@@ -875,7 +881,8 @@
                         150
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 265,
@@ -885,7 +892,8 @@
                         100
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 266,
@@ -895,7 +903,8 @@
                         50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 267,
@@ -905,7 +914,8 @@
                         350
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 268,
@@ -915,7 +925,8 @@
                         300
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 269,
@@ -925,7 +936,8 @@
                         250
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 288,
@@ -935,7 +947,8 @@
                         -350
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 289,
@@ -945,7 +958,8 @@
                         -300
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 290,
@@ -955,7 +969,8 @@
                         -250
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 291,
@@ -965,7 +980,8 @@
                         -150
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 292,
@@ -975,7 +991,8 @@
                         -100
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 293,
@@ -985,7 +1002,8 @@
                         -50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 294,
@@ -995,7 +1013,8 @@
                         150
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 295,
@@ -1005,7 +1024,8 @@
                         100
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 296,
@@ -1015,7 +1035,8 @@
                         50
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 297,
@@ -1025,7 +1046,8 @@
                         350
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 298,
@@ -1035,7 +1057,8 @@
                         300
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 },
                 {
                     "id": 299,
@@ -1045,7 +1068,8 @@
                         250
                     ],
                     "original_parent_id": 0,
-                    "ignore_orbit_overlap_checks": true
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0
                 }
             ]
         }
